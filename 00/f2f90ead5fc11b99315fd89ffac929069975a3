@@ -1,0 +1,36 @@
+src-tauri/src/services/skill/discovery.rs
+  s_3bb19e69a753ca::t_39313292c451fd 163-164
+src-tauri/src/services/skill.rs
+  s_3bb19e69a753ca::t_c61b940f9abbef 381,383-388,390-396
+  s_3bb19e69a753ca::t_9040618f8e4d7a 414-417,419-421
+  s_3bb19e69a753ca::t_39313292c451fd 382,389
+src-tauri/src/services/skill/tests.rs
+  s_3bb19e69a753ca::t_c9df3ec2b46132 1289
+  s_3bb19e69a753ca::t_09678d3ce3ca85 1261,1275-1277
+  s_3bb19e69a753ca::t_8a9af1526e58d7 1244-1255,1257-1260,1262-1264,1266,1268-1269,1271,1273-1274,1279-1288,1290,1293-1306,1308-1309,1311,1313-1315,1318-1319,1324-1326,1328-1331
+  s_3bb19e69a753ca::t_efd0fd7dbb61c6 1320-1323
+  s_3bb19e69a753ca::t_96e30aedc9ee9b 1099-1102,1118-1190,1192-1231,1243,1256,1265,1267,1270,1272,1278,1291-1292,1307,1310,1312,1316-1317,1371-1414,1417-1434
+  s_3bb19e69a753ca::t_3e8b7365d1ad43 1103-1104,1191,1232-1242,1327,1332-1370,1415-1416
+src-tauri/src/services/skill/download.rs
+  s_3bb19e69a753ca::t_07fe17b402ff4c 592,646-648,679-681,683-684,690,697
+  s_3bb19e69a753ca::t_05e5ff1c5aec60 840-856,858-860,862
+  s_3bb19e69a753ca::t_609981331aa025 590-591,593-596,600-601,610,612-635,637-644
+  s_3bb19e69a753ca::t_6ff4a9e9d4b72d 685,689,691,693-696,698-748,750-752,756-760,762-782,857,861
+  s_3bb19e69a753ca::t_5c04d75b0b3ba5 658
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "00f2f90ead5fc11b99315fd89ffac929069975a3",
+  "prompts": {},
+  "sessions": {
+    "s_3bb19e69a753ca": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0a8b82a3-9f38-493b-984f-4b6a25daa771",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  }
+}
