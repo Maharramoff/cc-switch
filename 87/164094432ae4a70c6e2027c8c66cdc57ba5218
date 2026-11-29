@@ -1,0 +1,34 @@
+src-tauri/src/services/skill/discovery.rs
+  s_3bb19e69a753ca::t_35d18efa4b4616 488-490,510-523
+src-tauri/src/services/skill/download.rs
+  s_3bb19e69a753ca::t_6ec8e951c36254 789-796,960-961,968-970,975-982,985,987-998
+  s_3bb19e69a753ca::t_bbe59533150c3e 883-886
+src-tauri/src/services/skill.rs
+  s_3bb19e69a753ca::t_6ec8e951c36254 422-425
+src-tauri/src/services/skill/tests.rs
+  s_3bb19e69a753ca::t_51068f06de7f83 1337-1339,1345-1347
+  s_3bb19e69a753ca::t_af959a92df5e1c 1485-1487,1491,1510
+  s_3bb19e69a753ca::t_985b1a1a8a852a 1419,1552-1610
+  s_3bb19e69a753ca::t_bd3c79566f61fa 1501-1502,1512-1515
+  s_3bb19e69a753ca::t_53b1bda69f9ea1 1451-1483
+  s_3bb19e69a753ca::t_ddf66dacd0e69b 1295-1299
+  s_3bb19e69a753ca::t_ec559c140282ce 1484,1488-1490,1492-1500,1503-1509,1511,1516-1517
+  s_3bb19e69a753ca::t_6bfe179f5e3591 1285-1286
+  s_3bb19e69a753ca::t_571f3320564e06 1420-1450
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "87164094432ae4a70c6e2027c8c66cdc57ba5218",
+  "prompts": {},
+  "sessions": {
+    "s_3bb19e69a753ca": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0a8b82a3-9f38-493b-984f-4b6a25daa771",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Maharramoff <sh.maharramov@gmail.com>"
+    }
+  }
+}
